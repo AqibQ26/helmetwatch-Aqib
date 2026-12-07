@@ -1,0 +1,4 @@
+Initially, the script could not locate the Python file because the
+terminal was in the wrong folder ig!
+I fixed it by moving to the correct folder(week1) and running the code
+again. After that it worked properly.
